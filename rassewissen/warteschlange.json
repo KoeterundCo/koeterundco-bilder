@@ -1,0 +1,6 @@
+{
+  "hinweis": "Nur Einträge mit status 'freigegeben' werden automatisch veröffentlicht, in Listenreihenfolge. Nach dem Posten: status 'veroeffentlicht', Datum und media_id eintragen.",
+  "posts": [
+    {"ordner": "deutsche-dogge", "rasse": "Deutsche Dogge", "status": "freigegeben", "veroeffentlicht_am": null, "media_id": null}
+  ]
+}
